@@ -1,5 +1,5 @@
 [project]
-name = "gitbucket-mcp"
+name = "iflow-mcp_moritalous-gitbucket-mcp"
 version = "0.1.0"
 description = "GitBucket MCP Server"
 readme = "README.md"
@@ -7,3 +7,6 @@ requires-python = ">=3.10"
 dependencies = [
     "fastmcp>=2.5.2",
 ]
+
+[project.scripts]
+gitbucket-mcp = "main:main"
